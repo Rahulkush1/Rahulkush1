@@ -1,108 +1,92 @@
+<!-- Creative Developer Studio · Rahul Kushwaha -->
+<div align="center">
 
+<img src="./assets/studio/hero.svg" alt="Hey, I'm Rahul Kushwaha. Developer, explorer, creative builder." width="100%"/>
 
+<br/>
 
-<div align='center' width='100%' >
-  
-<img alt="Coder GIF" height=250 width='100%'  src="https://drive.google.com/uc?id=11LQ05ZdzRaQkcmeXNX1uijUga6ht1bKw" />
+<a href="https://rahulkush1.github.io/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-292541?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=D4BFFF" /></a>
+<a href="https://www.linkedin.com/in/rahulkushwaha19/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-292541?style=for-the-badge&amp;logo=linkedin&amp;logoColor=D4BFFF" /></a>
+<a href="https://rahulkushwaha-resume.tiiny.site"><img alt="Resume" src="https://img.shields.io/badge/Resume-292541?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=D4BFFF" /></a>
+<a href="mailto:rahulkush2023@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-292541?style=for-the-badge&amp;logo=gmail&amp;logoColor=D4BFFF" /></a>
 
 </div>
 
+## ✦ A little about me
 
+Hey! I'm Rahul, a software engineer from Indore, India. I like building things, figuring out how they work, and making them a little better every day.
 
-<h1 align="center">Hi
-  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="29px" height="29px">
-  <br />
-    <br />
+I've spent 3+ years working on web applications and backend systems. These days, I'm exploring the intersection of software and AI — from useful LLM integrations to intelligent agents.
 
- ![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=30&pause=1000&color=FFFFFF&center=true&random=false&width=435&lines=+I'm+Rahul+Kushwaha)
- 
- </h1>
-<h3 align="center">A passionate Software developer from India  </h3>
+<img src="./assets/studio/studio.svg" width="100%" alt="Build web apps and backend systems. Explore AI, RAG and intelligent agents. Create useful products."/>
 
-### 🚀 About Me
+<details>
+<summary>More about my engineering journey</summary>
 
-- 🌱 I’m currently learning and Implementing **React js**
+- Software development with Ruby on Rails, React and REST APIs.
+- Experience integrating Claude and AWS Bedrock into SaaS applications.
+- Currently exploring Python, FastAPI, vector databases and Agentic RAG.
+- Interested in clean code, maintainable systems and thoughtful user experiences.
 
-- 💬 Ask me about **Ruby on Rails , React js, Node js, MySQL, C++ , OOPs**
+</details>
 
-- 📫 How to reach me **rahulkush2023@gmail.com**
+## ✦ Things I've built
 
-- 📄 Know about my experiences [https://rahulkushwaha-resume.tiiny.site](https://rahulkushwaha-resume.tiiny.site)
+<table>
+<tr>
+<td width="50%"><a href="https://github.com/Rahulkush1/Foodie-Online-Food-Ordering-Website"><img src="./assets/studio/foodie.svg" alt="Foodie — A little easier to order your favorites." width="100%"/></a></td>
+<td width="50%"><a href="https://github.com/Rahulkush1/ChitChat"><img src="./assets/studio/chitchat.svg" alt="ChitChat — Making conversations feel effortless." width="100%"/></a></td>
+</tr>
+<tr>
+<td width="50%"><a href="https://github.com/Rahulkush1/RentalPropertyApi"><img src="./assets/studio/rental.svg" alt="RentalProperty API — Find a place to call home." width="100%"/></a></td>
+<td width="50%"><a href="https://github.com/Rahulkush1/my-ai-portfolio"><img src="./assets/studio/portfolio.svg" alt="My AI Portfolio — A digital home for my work and ideas." width="100%"/></a></td>
+</tr>
+</table>
 
-- 🙋 Get to Know more about me [https://rahulkush1.github.io/](https://rahulkush1.github.io/)
+[Browse all my public projects →](https://github.com/Rahulkush1?tab=repositories)
 
-## 🛠️ Skills
-
-<div align='center' width='100%' >
-<img alt="Coder GIF" height=250 width='100%'  src="https://images.squarespace-cdn.com/content/v1/5769fc401b631bab1addb2ab/1541580611624-TE64QGKRJG8SWAIUS7NS/ke17ZwdGBToddI8pDm48kPoswlzjSVMM-SxOp7CV59BZw-zPPgdn4jUwVcJE1ZvWQUxwkmyExglNqGp0IvTJZamWLI2zvYWH8K3-s_4yszcp2ryTI0HqTOaaUohrI8PI6FXy8c9PWtBlqAVlUS5izpdcIXDZqDYvprRqZ29Pw0o/coding-freak.gif" />
-</div>
-
-### Languages
-
-![javascript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![c++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![ruby](https://img.shields.io/badge/Ruby-CC342D?style=for-the-badge&logo=ruby&logoColor=white)
-
-
-### Front-End Development
-
-![react](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![redux](https://img.shields.io/badge/Redux-593D88?style=for-the-badge&logo=redux&logoColor=white)
-![react-router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white)
-![material-ui](https://img.shields.io/badge/Material_UI-0081CB?style=for-the-badge&logo=mui&logoColor=white)
-![bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white)
-![html](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![css](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-### Back-End Development
-
-![node](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
-![rubyonrails](https://img.shields.io/badge/Ruby_on_Rails-CC0000?style=for-the-badge&logo=ruby-on-rails&logoColor=white)
-![expressjs](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge)
-
-
-### Databases
-
-![mysql](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white)
-![postgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![mongodb](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-
-
-
-## 📈 Stats
+## ✦ My creative toolkit
 
 <div align="center">
-    <img src="https://github-profile-trophy.vercel.app/?username=rahulkush1&row=1&column=6&margin-h=8&theme=darkhub&count_private=true&margin-w=15&no-frame=true" alt="profile trophies" />
-    <br />
-    <br />
-    <img src="https://github-readme-stats.vercel.app/api?username=rahulkush1&theme=blue-green" alt="Rahul kushwaha's GitHub Stats">
-    <br />
-    <br />
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rahulkush1&theme=blue-green&margin-h=15" alt="Rahul kushwaha's GitHub Stats">
-  
-</div>
 
-<h3 align="left">Support:</h3>
-<p><a href="https://www.buymeacoffee.com/rahulkush1"> <img align="left" src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="rahulkush1" /></a><a href="https://ko-fi.com/rahulkushwaha"> <img align="left" src="https://cdn.ko-fi.com/cdn/kofi3.png?v=3" height="50" width="210" alt="rahulkushwaha" /></a></p><br><br>
+<img alt="Ruby, Rails, Python, FastAPI, JavaScript, React, Redux, Node.js, Express" src="https://skillicons.dev/icons?i=ruby,rails,py,fastapi,js,react,redux,nodejs,express&amp;perline=9" />
 
-## 🔗 Links
+<br/>
 
-[//]: #[![portfolio](https://img.shields.io/badge/Portfolio-5340ff?style=for-the-badge&logo=Google-chrome&logoColor=white)](https://tapajyoti-bose.vercel.app/)
-[![resume](https://img.shields.io/badge/Resume-4285F4?style=for-the-badge&logo=read-the-docs&logoColor=white)](https://rahulkushwaha-resume.tiiny.site)
-[![linked-in](https://img.shields.io/badge/Linked_In-0077B5?style=for-the-badge&logo=LinkedIn&logoColor=white)](https://www.linkedin.com/in/rahulkushwaha19/?_l=en_US)
-[![github](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=GitHub&logoColor=white)](https://github.com/rahulkush1)
-[![gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=Gmail&logoColor=white)](mailto:rahulkush2023@gmail.com)
-
-<div align='center'>
-  <img alt="Coder GIF" height=250 width=350 src="https://raw.githubusercontent.com/TheDudeThatCode/TheDudeThatCode/master/Assets/Developer.gif" />
-</div>
-
-<br /> 
-
-<div align='center' width='100%' >
-  
-<img alt="Coder GIF" height=200 width='100%'  src="https://drive.google.com/uc?id=1mZLA3nnJ1decKLdrxwnZRMzjMGX8Soeh" />
+<img alt="PostgreSQL, Redis, MongoDB, Docker, Git, GitHub, VS Code, AWS" src="https://skillicons.dev/icons?i=postgres,redis,mongodb,docker,git,github,vscode,aws&amp;perline=8" />
 
 </div>
 
+<details>
+<summary>Currently exploring — the AI side of things</summary>
+
+`LLMs` · `Claude API` · `LangChain` · `RAG` · `pgVector` · `Agentic AI` · `MCP`
+
+I am experimenting with retrieval, tool calling and AI workflows that go beyond a basic chatbot.
+
+</details>
+
+## ✦ Little wins, every day
+
+<div align="center">
+
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Rahulkush1&amp;bg_color=0d1117&amp;color=c9b9ec&amp;line=b6a1ff&amp;point=77e8ff&amp;area=true&amp;hide_border=true"/>
+<img alt="Rahul's GitHub contribution activity" width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Rahulkush1&amp;bg_color=ffffff&amp;color=514378&amp;line=7856c8&amp;point=167c98&amp;area=true&amp;hide_border=true"/>
+</picture>
+
+[View my GitHub activity →](https://github.com/Rahulkush1)
+
+</div>
+
+## ✦ Let's make something cool
+
+Always happy to connect with people who enjoy technology, creative ideas, and building useful things.
+
+[LinkedIn](https://www.linkedin.com/in/rahulkushwaha19/) · [Portfolio](https://rahulkush1.github.io/) · [Email](mailto:rahulkush2023@gmail.com)
+
+<div align="center">
+
+<img src="./assets/studio/footer.svg" alt="Stay curious. Keep creating. Thanks for stopping by." width="100%"/>
+
+</div>
