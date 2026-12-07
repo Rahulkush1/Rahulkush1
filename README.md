@@ -14,116 +14,262 @@
 
 </div>
 
-## ✦ DevStudio — work inside my developer universe
+## ✦ DevStudio — explore my virtual workspace
 
-<img src="./assets/universe/workspace.svg" width="100%" alt="Five virtual workstations: developer desk, backend workshop, product studio, AI research lab, creator launchpad"/>
+<img src="./assets/universe/workspace.svg" width="100%" alt="Five virtual workstations: developer desk, backend workshop, product studio, AI lab and creator launchpad"/>
 
-**Not a quiz.** Step into a simulated developer workspace. Set up a project, build an API, assemble a product, run an AI pipeline and ship a demo. Each completed mission unlocks a piece of my story.
+**Welcome to my interactive career journey.** Explore each workstation right here on GitHub. Open its work steps to inspect simulated results and reveal the real experience behind them. No external app, no quiz, no sign-in.
 
-[**Open the interactive workspace (GitHub Pages)**](https://rahulkush1.github.io/Rahulkush1/) · [Game source / download HTML](./docs/index.html)
+<details open>
+<summary><b>💻 STAGE 01 · Developer Desk</b> — Developer identity</summary>
 
-The standalone game runs in your browser, with local progress, terminal commands, a visual preview and unlockable profile cards. It is a simulation; it does not execute real shell commands or deploy anything. If Pages is not yet enabled, download the HTML file from the source link and open it locally.
+<img src="./assets/universe/mission-1.svg" width="100%" alt="Developer Desk animated illustration: Initialize, Create files, Commit"/>
 
-<details>
-<summary><b>Mission walkthroughs — explore without leaving GitHub</b></summary>
-
-<details>
-<summary>01 · The Developer Desk</summary>
-
-Set up a fresh development environment.
-
-- `git init` — Initialize workspace
-- `mkdir app && touch README.md` — Create project files
-- `git add . && git commit -m 'Initialize workspace'` — Commit your setup
+Initialize a workspace and discover the person behind the code.
 
 <details>
-<summary>Open mission reward · Developer identity</summary>
+<summary><b>01 · Initialize repository</b> — inspect result</summary>
 
-Meet Rahul — a software engineer from Indore, India, with 3+ years of experience. I enjoy building useful products and learning through hands-on work.
+```text
+$ git init
+Initialized demo repository in /devstudio
+```
+
+</details>
+
+<details>
+<summary><b>02 · Prepare the workspace</b> — inspect result</summary>
+
+```text
+$ mkdir app && touch README.md
+Created app/ and README.md
+```
+
+</details>
+
+<details>
+<summary><b>03 · Commit the first change</b> — inspect result</summary>
+
+```text
+$ git add . && git commit -m 'Initialize workspace'
+[main] Initial workspace committed
+```
+
+</details>
+
+<details>
+<summary><b>✦ Reveal profile chapter — Developer identity</b></summary>
+
+I'm Rahul Kushwaha, a software engineer based in Indore, India, with 3+ years of experience in software development. I enjoy turning ideas into reliable products.
+
+**Tools & interests:** Git · Clean code · Agile development
 
 </details>
 
 </details>
 
 <details>
-<summary>02 · The Backend Workshop</summary>
+<summary><b>⚙️ STAGE 02 · Backend Workshop</b> — Backend experience</summary>
 
-Bring a small rental-property API to life.
+<img src="./assets/universe/mission-2.svg" width="100%" alt="Backend Workshop animated illustration: Database, REST API, 200 OK"/>
 
-- `connect postgres` — Connect database
-- `route GET /properties` — Mount API endpoint
-- `test api` — Run integration tests
+Follow a rental property request from database to API response.
 
 <details>
-<summary>Open mission reward · Backend engineering</summary>
+<summary><b>01 · Connect the database</b> — inspect result</summary>
 
-My backend foundation is Ruby on Rails, REST APIs, PostgreSQL and Redis. I have built rental-property APIs and contributed to production SaaS systems.
-
-[Explore the project or profile →](https://github.com/Rahulkush1/RentalPropertyApi)
-
-</details>
+```text
+$ connect postgres
+Database connection ready (demo).
+```
 
 </details>
 
 <details>
-<summary>03 · The Product Studio</summary>
+<summary><b>02 · Register the endpoint</b> — inspect result</summary>
 
-Assemble a food ordering interface and test its cart.
-
-- `render Menu` — Add menu component
-- `connect CartState` — Wire cart state
-- `cart add burger` — Add a burger to cart
-
-<details>
-<summary>Open mission reward · Full-stack projects</summary>
-
-Foodie is my full-stack food ordering application. I work with React, JavaScript, Node.js, Express and MongoDB to connect useful interfaces to reliable APIs.
-
-[Explore the project or profile →](https://github.com/Rahulkush1/Foodie-Online-Food-Ordering-Website)
-
-</details>
+```text
+$ route GET /properties
+GET /properties registered.
+```
 
 </details>
 
 <details>
-<summary>04 · The AI Research Lab</summary>
+<summary><b>03 · Inspect the API response</b> — inspect result</summary>
 
-Construct and execute a tiny retrieval-augmented AI workflow.
+```text
+GET /properties
+200 OK · [{ id: 1, title: "Demo apartment" }]
+```
 
-- `index documents` — Index sample knowledge
-- `retrieve backend experience` — Retrieve relevant context
-- `agent run` — Run agent response
+</details>
 
 <details>
-<summary>Open mission reward · Applied AI exploration</summary>
+<summary><b>✦ Reveal profile chapter — Backend experience</b></summary>
 
-I integrate LLMs such as Claude and AWS Bedrock into applications and am exploring Python, FastAPI, RAG, vector databases and tool-using agents.
+My professional foundation is Ruby on Rails, REST APIs, PostgreSQL and Redis. My RentalPropertyApi project covers rental listings and backend workflows. I also contribute to SaaS application development.
+
+**Tools & interests:** Rails · PostgreSQL · Redis · REST · RSpec
 
 </details>
 
 </details>
 
 <details>
-<summary>05 · The Creator Launchpad</summary>
+<summary><b>🎨 STAGE 03 · Product Studio</b> — Full-stack projects</summary>
 
-Package your virtual product, review it, and launch the demo.
+<img src="./assets/universe/mission-3.svg" width="100%" alt="Product Studio animated illustration: Menu UI, Cart state, Order ready"/>
 
-- `build demo` — Build release
-- `review release` — Review launch checklist
-- `deploy demo` — Launch virtual product
+Assemble a food-ordering experience, from menu to cart.
 
 <details>
-<summary>Open mission reward · Creator identity</summary>
+<summary><b>01 · Render the menu</b> — inspect result</summary>
 
-Beyond engineering, I create technology-focused content as TechPointRK. I enjoy sharing practical AI and developer ideas and turning experiments into useful experiences.
+```text
+render Menu
+Menu component mounted: burger, sample item.
+```
 
-[Explore the project or profile →](https://www.instagram.com/techpointrk/)
+</details>
+
+<details>
+<summary><b>02 · Connect application state</b> — inspect result</summary>
+
+```text
+connect CartState
+Cart state initialized: 0 items.
+```
+
+</details>
+
+<details>
+<summary><b>03 · Add an item to the cart</b> — inspect result</summary>
+
+```text
+cart add burger
+Cart updated: 1 item.
+```
+
+</details>
+
+<details>
+<summary><b>✦ Reveal profile chapter — Full-stack projects</b></summary>
+
+Foodie is my full-stack food-ordering application. I use React, JavaScript, Node.js, Express and MongoDB to build user-facing products backed by APIs.
+
+**Tools & interests:** React · Node.js · Express · MongoDB
 
 </details>
 
 </details>
 
+<details>
+<summary><b>🤖 STAGE 04 · AI Research Lab</b> — Applied AI journey</summary>
+
+<img src="./assets/universe/mission-4.svg" width="100%" alt="AI Research Lab animated illustration: Knowledge, Retrieval, AI agent"/>
+
+Watch a sample RAG pipeline retrieve context and compose a response.
+
+<details>
+<summary><b>01 · Index sample knowledge</b> — inspect result</summary>
+
+```text
+index documents
+Indexed sample profile knowledge.
+```
+
 </details>
+
+<details>
+<summary><b>02 · Retrieve context</b> — inspect result</summary>
+
+```text
+retrieve backend experience
+Retrieved: Rails, REST APIs, PostgreSQL, Redis.
+```
+
+</details>
+
+<details>
+<summary><b>03 · Run the simulated agent</b> — inspect result</summary>
+
+```text
+agent run
+Response: Rahul builds backend services with Rails and REST APIs.
+```
+
+</details>
+
+<details>
+<summary><b>✦ Reveal profile chapter — Applied AI journey</b></summary>
+
+I have integrated Claude and AWS Bedrock into SaaS applications. I am exploring Python, FastAPI, LLMs, vector databases, RAG and tool-using agents.
+
+**Tools & interests:** Claude · AWS Bedrock · Python · RAG · pgVector
+
+</details>
+
+</details>
+
+<details>
+<summary><b>🚀 STAGE 05 · Creator Launchpad</b> — Creator identity</summary>
+
+<img src="./assets/universe/mission-5.svg" width="100%" alt="Creator Launchpad animated illustration: Build, Review, Launch"/>
+
+Package a virtual release and send it out into the developer universe.
+
+<details>
+<summary><b>01 · Build a release</b> — inspect result</summary>
+
+```text
+build demo
+Demo artifact prepared.
+```
+
+</details>
+
+<details>
+<summary><b>02 · Review the launch checklist</b> — inspect result</summary>
+
+```text
+review release
+Documentation and demo checks complete.
+```
+
+</details>
+
+<details>
+<summary><b>03 · Launch the demo</b> — inspect result</summary>
+
+```text
+deploy demo
+Virtual launch successful. No external services changed.
+```
+
+</details>
+
+<details>
+<summary><b>✦ Reveal profile chapter — Creator identity</b></summary>
+
+I create technology-focused content as TechPointRK, sharing practical AI and developer ideas. I enjoy learning by building, explaining what I discover, and creating useful experiences.
+
+**Tools & interests:** TechPointRK · Communication · Product thinking
+
+</details>
+
+</details>
+
+<details>
+<summary><b>🏆 Final room — the complete developer story</b></summary>
+
+You've explored five areas of my work: software engineering, backend systems, full-stack products, applied AI and technology content creation.
+
+**My approach:** Build something useful, understand how it works, and keep improving it.
+
+</details>
+
+<sub>Inline interactive walkthrough. The work outputs and animations are illustrative; they do not execute commands, verify completion or track XP. All sections can be opened in any order.</sub>
 
 ## ✦ Player status
 
