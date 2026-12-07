@@ -1,10 +1,5 @@
-<!-- Engineering Atlas · Midnight edition -->
-<p align="center">
-<a href="https://github.com/Rahulkush1"><img src="./assets/themes/buttons/midnight.svg" width="100" alt="Midnight color edition" title="Open Midnight color edition"/></a>&nbsp;&nbsp;<a href="https://github.com/Rahulkush1/Rahulkush1/blob/main/themes/ocean.md"><img src="./assets/themes/buttons/ocean.svg" width="100" alt="Ocean color edition" title="Open Ocean color edition"/></a>&nbsp;&nbsp;<a href="https://github.com/Rahulkush1/Rahulkush1/blob/main/themes/forest.md"><img src="./assets/themes/buttons/forest.svg" width="100" alt="Forest color edition" title="Open Forest color edition"/></a>&nbsp;&nbsp;<a href="https://github.com/Rahulkush1/Rahulkush1/blob/main/themes/sunset.md"><img src="./assets/themes/buttons/sunset.svg" width="100" alt="Sunset color edition" title="Open Sunset color edition"/></a>&nbsp;&nbsp;<a href="https://github.com/Rahulkush1/Rahulkush1/blob/main/themes/graphite.md"><img src="./assets/themes/buttons/graphite.svg" width="100" alt="Graphite color edition" title="Open Graphite color edition"/></a>
-</p>
-<p align="center"><sub>Midnight edition · Color options open alternate GitHub README views.</sub></p>
-
-<img src="./assets/themes/midnight/hero.svg" alt="Rahul Kushwaha — Software Engineer, Backend and Applied AI" width="100%"/>
+<!-- Engineering Atlas · automatic light/dark appearance -->
+<picture><source media="(prefers-color-scheme: light)" srcset="./assets/themes/light/hero.svg"/><source media="(prefers-color-scheme: dark)" srcset="./assets/themes/midnight/hero.svg"/><img src="./assets/themes/midnight/hero.svg" alt="Rahul Kushwaha — Software Engineer, Backend and Applied AI" width="100%"/></picture>
 
 <p align="center">
 <a href="https://www.linkedin.com/in/rahulkushwaha19/">LinkedIn</a> &nbsp;·&nbsp; <a href="https://rahulkush1.github.io/">Portfolio</a> &nbsp;·&nbsp; <a href="https://rahulkushwaha-resume.tiiny.site">Resume</a> &nbsp;·&nbsp; <a href="mailto:rahulkush2023@gmail.com">Email</a>
@@ -19,11 +14,11 @@ Software engineer from Indore, India, with 3+ years of experience building backe
 ## Selected projects
 
 <p align="center">
-<a href="https://github.com/Rahulkush1/Foodie-Online-Food-Ordering-Website"><img src="./assets/themes/midnight/foodie.svg" width="48%" alt="Foodie — full-stack food ordering application" title="Foodie — full-stack food ordering application"/></a><img src="./assets/layout/gap.svg" width="2%" alt=""/><a href="https://github.com/Rahulkush1/ChitChat"><img src="./assets/themes/midnight/chitchat.svg" width="48%" alt="ChitChat — communication application" title="ChitChat — communication application"/></a>
+<a href="https://github.com/Rahulkush1/Foodie-Online-Food-Ordering-Website"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/themes/light/foodie.svg"/><source media="(prefers-color-scheme: dark)" srcset="./assets/themes/midnight/foodie.svg"/><img src="./assets/themes/midnight/foodie.svg" width="48%" alt="Foodie — full-stack food ordering application" title="Foodie — full-stack food ordering application"/></picture></a><img src="./assets/layout/gap.svg" width="2%" alt=""/><a href="https://github.com/Rahulkush1/ChitChat"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/themes/light/chitchat.svg"/><source media="(prefers-color-scheme: dark)" srcset="./assets/themes/midnight/chitchat.svg"/><img src="./assets/themes/midnight/chitchat.svg" width="48%" alt="ChitChat — communication application" title="ChitChat — communication application"/></picture></a>
 </p>
 
 <p align="center">
-<a href="https://github.com/Rahulkush1/RentalPropertyApi"><img src="./assets/themes/midnight/rental.svg" width="48%" alt="RentalProperty API — rental listing backend" title="RentalProperty API — rental listing backend"/></a><img src="./assets/layout/gap.svg" width="2%" alt=""/><a href="https://github.com/Rahulkush1/my-ai-portfolio"><img src="./assets/themes/midnight/portfolio.svg" width="48%" alt="My AI Portfolio — responsive React portfolio" title="My AI Portfolio — responsive React portfolio"/></a>
+<a href="https://github.com/Rahulkush1/RentalPropertyApi"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/themes/light/rental.svg"/><source media="(prefers-color-scheme: dark)" srcset="./assets/themes/midnight/rental.svg"/><img src="./assets/themes/midnight/rental.svg" width="48%" alt="RentalProperty API — rental listing backend" title="RentalProperty API — rental listing backend"/></picture></a><img src="./assets/layout/gap.svg" width="2%" alt=""/><a href="https://github.com/Rahulkush1/my-ai-portfolio"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/themes/light/portfolio.svg"/><source media="(prefers-color-scheme: dark)" srcset="./assets/themes/midnight/portfolio.svg"/><img src="./assets/themes/midnight/portfolio.svg" width="48%" alt="My AI Portfolio — responsive React portfolio" title="My AI Portfolio — responsive React portfolio"/></picture></a>
 </p>
 
 [Explore all public repositories →](https://github.com/Rahulkush1?tab=repositories)
@@ -49,7 +44,7 @@ Software engineer from Indore, India, with 3+ years of experience building backe
 
 ## Applied AI lab
 
-<img src="./assets/themes/midnight/ai-lab.svg" alt="Conceptual agentic RAG workflow: knowledge, retrieval, agent, tools and response" width="100%"/>
+<picture><source media="(prefers-color-scheme: light)" srcset="./assets/themes/light/ai-lab.svg"/><source media="(prefers-color-scheme: dark)" srcset="./assets/themes/midnight/ai-lab.svg"/><img src="./assets/themes/midnight/ai-lab.svg" alt="Conceptual agentic RAG workflow: knowledge, retrieval, agent, tools and response" width="100%"/></picture>
 
 I am exploring how retrieval, context and tools can make LLM applications more useful and reliable.
 
@@ -69,12 +64,12 @@ Ground answers in relevant context, validate outputs, evaluate retrieval and pla
 
 ## Engineering journey
 
-<img src="./assets/themes/midnight/constellation.svg" alt="My engineering interests: backend systems, full-stack products, applied AI and technology content" width="100%"/>
+<picture><source media="(prefers-color-scheme: light)" srcset="./assets/themes/light/constellation.svg"/><source media="(prefers-color-scheme: dark)" srcset="./assets/themes/midnight/constellation.svg"/><img src="./assets/themes/midnight/constellation.svg" alt="My engineering interests: backend systems, full-stack products, applied AI and technology content" width="100%"/></picture>
 
 <details>
 <summary><b>Public project timeline</b></summary>
 
-<img src="./assets/themes/midnight/timeline.svg" alt="Selected public repository creation dates from 2023 to 2026" width="100%"/>
+<picture><source media="(prefers-color-scheme: light)" srcset="./assets/themes/light/timeline.svg"/><source media="(prefers-color-scheme: dark)" srcset="./assets/themes/midnight/timeline.svg"/><img src="./assets/themes/midnight/timeline.svg" alt="Selected public repository creation dates from 2023 to 2026" width="100%"/></picture>
 
 - Apr 2023 — [Foodie](https://github.com/Rahulkush1/Foodie-Online-Food-Ordering-Website)
 - Nov 2023 — [RentalPropertyApi](https://github.com/Rahulkush1/RentalPropertyApi)
@@ -86,7 +81,7 @@ Ground answers in relevant context, validate outputs, evaluate retrieval and pla
 
 ## GitHub activity
 
-<img src="./assets/themes/midnight/activity.svg" alt="Public repository snapshot dated 7 December 2026: 19 public repositories found, three stars across five featured repositories" width="100%"/>
+<picture><source media="(prefers-color-scheme: light)" srcset="./assets/themes/light/activity.svg"/><source media="(prefers-color-scheme: dark)" srcset="./assets/themes/midnight/activity.svg"/><img src="./assets/themes/midnight/activity.svg" alt="Public repository snapshot dated 7 December 2026: 19 public repositories found, three stars across five featured repositories" width="100%"/></picture>
 
 <sub>Dated public repository snapshot, not a live contribution counter. See the native contribution calendar on my GitHub profile for current activity.</sub>
 
@@ -101,15 +96,15 @@ Ground answers in relevant context, validate outputs, evaluate retrieval and pla
 I enjoy sharing practical technology and developer ideas through TechPointRK, and connecting with people who build useful software.
 
 <p align="center">
-<a href="https://www.linkedin.com/in/rahulkushwaha19/"><img src="./assets/themes/midnight/social-0.svg" width="48%" alt="LinkedIn: Professional network" title="LinkedIn"/></a><img src="./assets/layout/gap.svg" width="2%" alt=""/><a href="https://www.instagram.com/techpointrk/"><img src="./assets/themes/midnight/social-1.svg" width="48%" alt="Instagram: @techpointrk" title="Instagram"/></a>
+<a href="https://www.linkedin.com/in/rahulkushwaha19/"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/themes/light/social-0.svg"/><source media="(prefers-color-scheme: dark)" srcset="./assets/themes/midnight/social-0.svg"/><img src="./assets/themes/midnight/social-0.svg" width="48%" alt="LinkedIn: Professional network" title="LinkedIn"/></picture></a><img src="./assets/layout/gap.svg" width="2%" alt=""/><a href="https://www.instagram.com/techpointrk/"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/themes/light/social-1.svg"/><source media="(prefers-color-scheme: dark)" srcset="./assets/themes/midnight/social-1.svg"/><img src="./assets/themes/midnight/social-1.svg" width="48%" alt="Instagram: @techpointrk" title="Instagram"/></picture></a>
 </p>
 
 <p align="center">
-<a href="https://rahulkush1.github.io/"><img src="./assets/themes/midnight/social-2.svg" width="48%" alt="Portfolio: Explore my work" title="Portfolio"/></a><img src="./assets/layout/gap.svg" width="2%" alt=""/><a href="https://github.com/Rahulkush1?tab=repositories"><img src="./assets/themes/midnight/social-3.svg" width="48%" alt="GitHub: Public repositories" title="GitHub"/></a>
+<a href="https://rahulkush1.github.io/"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/themes/light/social-2.svg"/><source media="(prefers-color-scheme: dark)" srcset="./assets/themes/midnight/social-2.svg"/><img src="./assets/themes/midnight/social-2.svg" width="48%" alt="Portfolio: Explore my work" title="Portfolio"/></picture></a><img src="./assets/layout/gap.svg" width="2%" alt=""/><a href="https://github.com/Rahulkush1?tab=repositories"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/themes/light/social-3.svg"/><source media="(prefers-color-scheme: dark)" srcset="./assets/themes/midnight/social-3.svg"/><img src="./assets/themes/midnight/social-3.svg" width="48%" alt="GitHub: Public repositories" title="GitHub"/></picture></a>
 </p>
 
 <p align="center">
-<a href="https://rahulkushwaha-resume.tiiny.site"><img src="./assets/themes/midnight/social-4.svg" width="48%" alt="Resume: Professional experience" title="Resume"/></a><img src="./assets/layout/gap.svg" width="2%" alt=""/><a href="mailto:rahulkush2023@gmail.com"><img src="./assets/themes/midnight/social-5.svg" width="48%" alt="Email: Get in touch" title="Email"/></a>
+<a href="https://rahulkushwaha-resume.tiiny.site"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/themes/light/social-4.svg"/><source media="(prefers-color-scheme: dark)" srcset="./assets/themes/midnight/social-4.svg"/><img src="./assets/themes/midnight/social-4.svg" width="48%" alt="Resume: Professional experience" title="Resume"/></picture></a><img src="./assets/layout/gap.svg" width="2%" alt=""/><a href="mailto:rahulkush2023@gmail.com"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/themes/light/social-5.svg"/><source media="(prefers-color-scheme: dark)" srcset="./assets/themes/midnight/social-5.svg"/><img src="./assets/themes/midnight/social-5.svg" width="48%" alt="Email: Get in touch" title="Email"/></picture></a>
 </p>
 
-<img src="./assets/themes/midnight/footer.svg" alt="Stay curious. Keep creating." width="100%"/>
+<picture><source media="(prefers-color-scheme: light)" srcset="./assets/themes/light/footer.svg"/><source media="(prefers-color-scheme: dark)" srcset="./assets/themes/midnight/footer.svg"/><img src="./assets/themes/midnight/footer.svg" alt="Stay curious. Keep creating." width="100%"/></picture>
