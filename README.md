@@ -1,4 +1,4 @@
-<!-- Developer Universe · Rahul Kushwaha -->
+<!-- Engineering Atlas · Rahul Kushwaha -->
 <div align="center">
 
 <img src="./assets/studio/hero.svg" alt="Hey, I'm Rahul Kushwaha. Developer, explorer, creative builder." width="100%"/>
@@ -14,300 +14,40 @@
 
 </div>
 
-## ✦ DevStudio — explore my virtual workspace
+## ✦ My engineering atlas
 
-<img src="./assets/universe/workspace.svg" width="100%" alt="Five virtual workstations: developer desk, backend workshop, product studio, AI lab and creator launchpad"/>
+<img src="./assets/atlas/constellation.svg" width="100%" alt="Engineering atlas connecting backend systems, full-stack products, applied AI and technology content creation"/>
 
-**Welcome to my interactive career journey.** Explore each workstation right here on GitHub. Open its work steps to inspect simulated results and reveal the real experience behind them. No external app, no quiz, no sign-in.
-
-<details open>
-<summary><b>💻 STAGE 01 · Developer Desk</b> — Developer identity</summary>
-
-<img src="./assets/universe/mission-1.svg" width="100%" alt="Developer Desk animated illustration: Initialize, Create files, Commit"/>
-
-Initialize a workspace and discover the person behind the code.
+I'm a software engineer based in Indore, India, with 3+ years of experience building applications and backend systems. I like understanding how things work — then making them simpler, more reliable and more useful.
 
 <details>
-<summary><b>01 · Initialize repository</b> — inspect result</summary>
+<summary><b>My approach to building software</b></summary>
 
-```text
-$ git init
-Initialized demo repository in /devstudio
-```
+- **Systems:** design reliable APIs, clear boundaries and maintainable code.
+- **Products:** connect thoughtful interfaces to useful backend workflows.
+- **Applied AI:** explore how retrieval, context and tools can make LLM applications more useful.
+- **Creation:** share what I'm learning through TechPointRK.
 
 </details>
+
+## ✦ The build trail
+
+<img src="./assets/atlas/timeline.svg" width="100%" alt="Public repository creation timeline: Foodie April 2023, RentalProperty API November 2023, ChitChat May 2024, code_polish February 2025, My AI Portfolio March 2026"/>
 
 <details>
-<summary><b>02 · Prepare the workspace</b> — inspect result</summary>
+<summary>Explore the projects behind the timeline</summary>
 
-```text
-$ mkdir app && touch README.md
-Created app/ and README.md
-```
-
-</details>
-
-<details>
-<summary><b>03 · Commit the first change</b> — inspect result</summary>
-
-```text
-$ git add . && git commit -m 'Initialize workspace'
-[main] Initial workspace committed
-```
+| Created | Public project | Focus |
+|---|---|---|
+| Apr 2023 | [Foodie](https://github.com/Rahulkush1/Foodie-Online-Food-Ordering-Website) | Full-stack food ordering |
+| Nov 2023 | [RentalPropertyApi](https://github.com/Rahulkush1/RentalPropertyApi) | Rental listing backend |
+| May 2024 | [ChitChat](https://github.com/Rahulkush1/ChitChat) | Communication application |
+| Feb 2025 | [code_polish](https://github.com/Rahulkush1/code_polish) | Ruby project |
+| Mar 2026 | [my-ai-portfolio](https://github.com/Rahulkush1/my-ai-portfolio) | React portfolio |
 
 </details>
 
-<details>
-<summary><b>✦ Reveal profile chapter — Developer identity</b></summary>
-
-I'm Rahul Kushwaha, a software engineer based in Indore, India, with 3+ years of experience in software development. I enjoy turning ideas into reliable products.
-
-**Tools & interests:** Git · Clean code · Agile development
-
-</details>
-
-</details>
-
-<details>
-<summary><b>⚙️ STAGE 02 · Backend Workshop</b> — Backend experience</summary>
-
-<img src="./assets/universe/mission-2.svg" width="100%" alt="Backend Workshop animated illustration: Database, REST API, 200 OK"/>
-
-Follow a rental property request from database to API response.
-
-<details>
-<summary><b>01 · Connect the database</b> — inspect result</summary>
-
-```text
-$ connect postgres
-Database connection ready (demo).
-```
-
-</details>
-
-<details>
-<summary><b>02 · Register the endpoint</b> — inspect result</summary>
-
-```text
-$ route GET /properties
-GET /properties registered.
-```
-
-</details>
-
-<details>
-<summary><b>03 · Inspect the API response</b> — inspect result</summary>
-
-```text
-GET /properties
-200 OK · [{ id: 1, title: "Demo apartment" }]
-```
-
-</details>
-
-<details>
-<summary><b>✦ Reveal profile chapter — Backend experience</b></summary>
-
-My professional foundation is Ruby on Rails, REST APIs, PostgreSQL and Redis. My RentalPropertyApi project covers rental listings and backend workflows. I also contribute to SaaS application development.
-
-**Tools & interests:** Rails · PostgreSQL · Redis · REST · RSpec
-
-</details>
-
-</details>
-
-<details>
-<summary><b>🎨 STAGE 03 · Product Studio</b> — Full-stack projects</summary>
-
-<img src="./assets/universe/mission-3.svg" width="100%" alt="Product Studio animated illustration: Menu UI, Cart state, Order ready"/>
-
-Assemble a food-ordering experience, from menu to cart.
-
-<details>
-<summary><b>01 · Render the menu</b> — inspect result</summary>
-
-```text
-render Menu
-Menu component mounted: burger, sample item.
-```
-
-</details>
-
-<details>
-<summary><b>02 · Connect application state</b> — inspect result</summary>
-
-```text
-connect CartState
-Cart state initialized: 0 items.
-```
-
-</details>
-
-<details>
-<summary><b>03 · Add an item to the cart</b> — inspect result</summary>
-
-```text
-cart add burger
-Cart updated: 1 item.
-```
-
-</details>
-
-<details>
-<summary><b>✦ Reveal profile chapter — Full-stack projects</b></summary>
-
-Foodie is my full-stack food-ordering application. I use React, JavaScript, Node.js, Express and MongoDB to build user-facing products backed by APIs.
-
-**Tools & interests:** React · Node.js · Express · MongoDB
-
-</details>
-
-</details>
-
-<details>
-<summary><b>🤖 STAGE 04 · AI Research Lab</b> — Applied AI journey</summary>
-
-<img src="./assets/universe/mission-4.svg" width="100%" alt="AI Research Lab animated illustration: Knowledge, Retrieval, AI agent"/>
-
-Watch a sample RAG pipeline retrieve context and compose a response.
-
-<details>
-<summary><b>01 · Index sample knowledge</b> — inspect result</summary>
-
-```text
-index documents
-Indexed sample profile knowledge.
-```
-
-</details>
-
-<details>
-<summary><b>02 · Retrieve context</b> — inspect result</summary>
-
-```text
-retrieve backend experience
-Retrieved: Rails, REST APIs, PostgreSQL, Redis.
-```
-
-</details>
-
-<details>
-<summary><b>03 · Run the simulated agent</b> — inspect result</summary>
-
-```text
-agent run
-Response: Rahul builds backend services with Rails and REST APIs.
-```
-
-</details>
-
-<details>
-<summary><b>✦ Reveal profile chapter — Applied AI journey</b></summary>
-
-I have integrated Claude and AWS Bedrock into SaaS applications. I am exploring Python, FastAPI, LLMs, vector databases, RAG and tool-using agents.
-
-**Tools & interests:** Claude · AWS Bedrock · Python · RAG · pgVector
-
-</details>
-
-</details>
-
-<details>
-<summary><b>🚀 STAGE 05 · Creator Launchpad</b> — Creator identity</summary>
-
-<img src="./assets/universe/mission-5.svg" width="100%" alt="Creator Launchpad animated illustration: Build, Review, Launch"/>
-
-Package a virtual release and send it out into the developer universe.
-
-<details>
-<summary><b>01 · Build a release</b> — inspect result</summary>
-
-```text
-build demo
-Demo artifact prepared.
-```
-
-</details>
-
-<details>
-<summary><b>02 · Review the launch checklist</b> — inspect result</summary>
-
-```text
-review release
-Documentation and demo checks complete.
-```
-
-</details>
-
-<details>
-<summary><b>03 · Launch the demo</b> — inspect result</summary>
-
-```text
-deploy demo
-Virtual launch successful. No external services changed.
-```
-
-</details>
-
-<details>
-<summary><b>✦ Reveal profile chapter — Creator identity</b></summary>
-
-I create technology-focused content as TechPointRK, sharing practical AI and developer ideas. I enjoy learning by building, explaining what I discover, and creating useful experiences.
-
-**Tools & interests:** TechPointRK · Communication · Product thinking
-
-</details>
-
-</details>
-
-<details>
-<summary><b>🏆 Final room — the complete developer story</b></summary>
-
-You've explored five areas of my work: software engineering, backend systems, full-stack products, applied AI and technology content creation.
-
-**My approach:** Build something useful, understand how it works, and keep improving it.
-
-</details>
-
-<sub>Inline interactive walkthrough. The work outputs and animations are illustrative; they do not execute commands, verify completion or track XP. All sections can be opened in any order.</sub>
-
-## ✦ Player status
-
-<img src="./assets/universe/status.svg" width="100%" alt="Current focus: backend and full stack, applied AI, TechPointRK"/>
-
-<details>
-<summary>Explore my developer inventory</summary>
-
-| Skill tree | Tools |
-|---|---|
-| Backend | Ruby on Rails, REST APIs, PostgreSQL, Redis |
-| Full stack | React, JavaScript, Node.js, Express, MongoDB |
-| AI exploration | Python, FastAPI, Claude, LangChain, RAG, pgVector, MCP |
-| Engineering craft | Git, Docker, RSpec, maintainable code |
-
-These are experience and learning areas, not measured skill scores or live online status.
-
-</details>
-
-## ✦ A little about me
-
-Hey! I'm Rahul, a software engineer from Indore, India. I like building things, figuring out how they work, and making them a little better every day.
-
-I've spent 3+ years working on web applications and backend systems. These days, I'm exploring the intersection of software and AI — from useful LLM integrations to intelligent agents.
-
-<img src="./assets/studio/studio.svg" width="100%" alt="Build web apps and backend systems. Explore AI, RAG and intelligent agents. Create useful products."/>
-
-<details>
-<summary>More about my engineering journey</summary>
-
-- Software development with Ruby on Rails, React and REST APIs.
-- Experience integrating Claude and AWS Bedrock into SaaS applications.
-- Currently exploring Python, FastAPI, vector databases and Agentic RAG.
-- Interested in clean code, maintainable systems and thoughtful user experiences.
-
-</details>
-
-## ✦ Things I've built
+## ✦ Selected projects
 
 <table>
 <tr>
@@ -334,16 +74,36 @@ I've spent 3+ years working on web applications and backend systems. These days,
 
 </div>
 
+## ✦ Inside my AI lab
+
+<img src="./assets/atlas/ai-lab.svg" width="100%" alt="Conceptual agentic RAG architecture connecting knowledge, retrieval, agent, tools and response"/>
+
+I have experience integrating Claude and AWS Bedrock into SaaS applications. I'm currently exploring how to design more reliable AI systems using Python, FastAPI, vector databases and agentic workflows.
+
 <details>
-<summary>Currently exploring — the AI side of things</summary>
+<summary><b>Field note 01 · Why retrieval comes before agents</b></summary>
 
-`LLMs` · `Claude API` · `LangChain` · `RAG` · `pgVector` · `Agentic AI` · `MCP`
-
-I am experimenting with retrieval, tool calling and AI workflows that go beyond a basic chatbot.
+Better chunks, useful metadata and a strong retrieval strategy can often solve a problem without an agent. I am exploring when dynamic tool selection actually adds value, rather than adding unnecessary complexity.
 
 </details>
 
-## ✦ Little wins, every day
+<details>
+<summary><b>Field note 02 · What makes an AI workflow reliable?</b></summary>
+
+Ground the answer in relevant context, keep tool boundaries clear, validate outputs and plan for failures. I'm interested in evaluating retrieval quality and understanding latency trade-offs.
+
+</details>
+
+<details>
+<summary><b>Field note 03 · My current learning stack</b></summary>
+
+`Python` · `FastAPI` · `Claude API` · `LangChain` · `RAG` · `pgVector` · `MCP`
+
+Focus: contextual retrieval, hybrid search, function calling and tool-using agents.
+
+</details>
+
+## ✦ GitHub activity
 
 <div align="center">
 
@@ -356,7 +116,7 @@ I am experimenting with retrieval, tool calling and AI workflows that go beyond 
 
 </div>
 
-## ✦ Achievement room
+## ✦ Learning milestones
 
 <details>
 <summary>Certifications & learning milestones</summary>
@@ -390,6 +150,31 @@ I am experimenting with retrieval, tool calling and AI workflows that go beyond 
 <tr>
 <td width="50%"><a href="https://rahulkushwaha-resume.tiiny.site"><img src="./assets/universe/social-4.svg" alt="Resume: Professional journey" width="100%"/></a></td>
 <td width="50%"><a href="mailto:rahulkush2023@gmail.com"><img src="./assets/universe/social-5.svg" alt="Email: Say hello" width="100%"/></a></td>
+</tr>
+</table>
+
+## ✦ Beyond the code
+
+<table>
+<tr>
+<td width="50%">
+
+**TechPointRK · Creator**
+
+Practical AI explainers, developer ideas and technology discoveries.
+
+[Explore my Instagram →](https://www.instagram.com/techpointrk/)
+
+</td>
+<td width="50%">
+
+**Engineering · Curiosity**
+
+I enjoy learning through experiments, exploring new tools and sharing what I find useful.
+
+[Connect on LinkedIn →](https://www.linkedin.com/in/rahulkushwaha19/)
+
+</td>
 </tr>
 </table>
 
