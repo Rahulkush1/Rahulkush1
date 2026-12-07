@@ -3,14 +3,9 @@
 
 <img src="./assets/studio/hero.svg" alt="Hey, I'm Rahul Kushwaha. Developer, explorer, creative builder." width="100%"/>
 
-<br/>
-
-<a href="https://rahulkush1.github.io/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-292541?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=D4BFFF" /></a>
-<a href="https://www.linkedin.com/in/rahulkushwaha19/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-292541?style=for-the-badge&amp;logo=linkedin&amp;logoColor=D4BFFF" /></a>
-<a href="https://rahulkushwaha-resume.tiiny.site"><img alt="Resume" src="https://img.shields.io/badge/Resume-292541?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=D4BFFF" /></a>
-<a href="mailto:rahulkush2023@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-292541?style=for-the-badge&amp;logo=gmail&amp;logoColor=D4BFFF" /></a>
-
-<a href="https://www.instagram.com/techpointrk/"><img alt="Instagram / TechPointRK" src="https://img.shields.io/badge/TechPointRK-292541?style=for-the-badge&amp;logo=instagram&amp;logoColor=F4A9D9"/></a>
+<p align="center">
+<a href="https://rahulkush1.github.io/">Portfolio</a> &nbsp;&nbsp;·&nbsp;&nbsp; <a href="https://www.linkedin.com/in/rahulkushwaha19/">LinkedIn</a> &nbsp;&nbsp;·&nbsp;&nbsp; <a href="https://www.instagram.com/techpointrk/">TechPointRK</a> &nbsp;&nbsp;·&nbsp;&nbsp; <a href="https://rahulkushwaha-resume.tiiny.site">Resume</a> &nbsp;&nbsp;·&nbsp;&nbsp; <a href="mailto:rahulkush2023@gmail.com">Email</a>
+</p>
 
 </div>
 
@@ -37,42 +32,42 @@ I'm a software engineer based in Indore, India, with 3+ years of experience buil
 <details>
 <summary>Explore the projects behind the timeline</summary>
 
-| Created | Public project | Focus |
-|---|---|---|
-| Apr 2023 | [Foodie](https://github.com/Rahulkush1/Foodie-Online-Food-Ordering-Website) | Full-stack food ordering |
-| Nov 2023 | [RentalPropertyApi](https://github.com/Rahulkush1/RentalPropertyApi) | Rental listing backend |
-| May 2024 | [ChitChat](https://github.com/Rahulkush1/ChitChat) | Communication application |
-| Feb 2025 | [code_polish](https://github.com/Rahulkush1/code_polish) | Ruby project |
-| Mar 2026 | [my-ai-portfolio](https://github.com/Rahulkush1/my-ai-portfolio) | React portfolio |
+- Apr 2023 — [Foodie](https://github.com/Rahulkush1/Foodie-Online-Food-Ordering-Website)
+- Nov 2023 — [RentalPropertyApi](https://github.com/Rahulkush1/RentalPropertyApi)
+- May 2024 — [ChitChat](https://github.com/Rahulkush1/ChitChat)
+- Feb 2025 — [code_polish](https://github.com/Rahulkush1/code_polish)
+- Mar 2026 — [my-ai-portfolio](https://github.com/Rahulkush1/my-ai-portfolio)
 
 </details>
 
 ## ✦ Selected projects
 
-<table>
-<tr>
-<td width="50%"><a href="https://github.com/Rahulkush1/Foodie-Online-Food-Ordering-Website"><img src="./assets/studio/foodie.svg" alt="Foodie — A little easier to order your favorites." width="100%"/></a></td>
-<td width="50%"><a href="https://github.com/Rahulkush1/ChitChat"><img src="./assets/studio/chitchat.svg" alt="ChitChat — Making conversations feel effortless." width="100%"/></a></td>
-</tr>
-<tr>
-<td width="50%"><a href="https://github.com/Rahulkush1/RentalPropertyApi"><img src="./assets/studio/rental.svg" alt="RentalProperty API — Find a place to call home." width="100%"/></a></td>
-<td width="50%"><a href="https://github.com/Rahulkush1/my-ai-portfolio"><img src="./assets/studio/portfolio.svg" alt="My AI Portfolio — A digital home for my work and ideas." width="100%"/></a></td>
-</tr>
-</table>
+<p align="center">
+<a href="https://github.com/Rahulkush1/Foodie-Online-Food-Ordering-Website"><img src="./assets/studio/foodie.svg" alt="Foodie — A little easier to order your favorites." width="48%"/></a><img src="./assets/layout/gap.svg" width="2%" alt=""/><a href="https://github.com/Rahulkush1/ChitChat"><img src="./assets/studio/chitchat.svg" alt="ChitChat — Making conversations feel effortless." width="48%"/></a>
+</p>
+
+<p align="center">
+<a href="https://github.com/Rahulkush1/RentalPropertyApi"><img src="./assets/studio/rental.svg" alt="RentalProperty API — Find a place to call home." width="48%"/></a><img src="./assets/layout/gap.svg" width="2%" alt=""/><a href="https://github.com/Rahulkush1/my-ai-portfolio"><img src="./assets/studio/portfolio.svg" alt="My AI Portfolio — A digital home for my work and ideas." width="48%"/></a>
+</p>
 
 [Browse all my public projects →](https://github.com/Rahulkush1?tab=repositories)
 
 ## ✦ My creative toolkit
 
-<div align="center">
+<p align="center"><b>Backend & frontend</b></p>
+<p align="center">
+<img src="https://skillicons.dev/icons?i=ruby" width="45" height="45" alt="ruby"/>&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=rails" width="45" height="45" alt="rails"/>&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=js" width="45" height="45" alt="JavaScript"/>&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=react" width="45" height="45" alt="react"/>&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=redux" width="45" height="45" alt="redux"/>&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=nodejs" width="45" height="45" alt="Node.js"/>&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=express" width="45" height="45" alt="express"/>
+</p>
 
-<img alt="Ruby, Rails, Python, FastAPI, JavaScript, React, Redux, Node.js, Express" src="https://skillicons.dev/icons?i=ruby,rails,py,fastapi,js,react,redux,nodejs,express&amp;perline=9" />
+<p align="center"><b>AI & data</b></p>
+<p align="center">
+<img src="https://skillicons.dev/icons?i=py" width="45" height="45" alt="Python"/>&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=fastapi" width="45" height="45" alt="FastAPI"/>&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=postgres" width="45" height="45" alt="PostgreSQL"/>&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=redis" width="45" height="45" alt="redis"/>&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=mongodb" width="45" height="45" alt="mongodb"/>&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=aws" width="45" height="45" alt="AWS"/>
+</p>
 
-<br/>
-
-<img alt="PostgreSQL, Redis, MongoDB, Docker, Git, GitHub, VS Code, AWS" src="https://skillicons.dev/icons?i=postgres,redis,mongodb,docker,git,github,vscode,aws&amp;perline=8" />
-
-</div>
+<p align="center"><b>Developer tools</b></p>
+<p align="center">
+<img src="https://skillicons.dev/icons?i=docker" width="45" height="45" alt="docker"/>&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=git" width="45" height="45" alt="git"/>&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=github" width="45" height="45" alt="github"/>&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=vscode" width="45" height="45" alt="VS Code"/>
+</p>
 
 ## ✦ Inside my AI lab
 
@@ -105,16 +100,9 @@ Focus: contextual retrieval, hybrid search, function calling and tool-using agen
 
 ## ✦ GitHub activity
 
-<div align="center">
+<img src="./assets/layout/activity.svg" width="100%" alt="Public GitHub snapshot: 19 public repositories, 3 stars across 5 featured repositories, and their primary languages, dated 7 December 2026"/>
 
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Rahulkush1&amp;bg_color=0d1117&amp;color=c9b9ec&amp;line=b6a1ff&amp;point=77e8ff&amp;area=true&amp;hide_border=true"/>
-<img alt="Rahul's GitHub contribution activity" width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Rahulkush1&amp;bg_color=ffffff&amp;color=514378&amp;line=7856c8&amp;point=167c98&amp;area=true&amp;hide_border=true"/>
-</picture>
-
-[View my GitHub activity →](https://github.com/Rahulkush1)
-
-</div>
+<sub>Repository snapshot, not a live contribution counter. The native GitHub contribution calendar below shows current activity.</sub>
 
 ## ✦ Learning milestones
 
@@ -138,45 +126,23 @@ Focus: contextual retrieval, hybrid search, function calling and tool-using agen
 
 ## ✦ Find me around the internet
 
-<table>
-<tr>
-<td width="50%"><a href="https://www.linkedin.com/in/rahulkushwaha19/"><img src="./assets/universe/social-0.svg" alt="LinkedIn: Professional network" width="100%"/></a></td>
-<td width="50%"><a href="https://www.instagram.com/techpointrk/"><img src="./assets/universe/social-1.svg" alt="Instagram: @techpointrk" width="100%"/></a></td>
-</tr>
-<tr>
-<td width="50%"><a href="https://rahulkush1.github.io/"><img src="./assets/universe/social-2.svg" alt="Portfolio: Explore my work" width="100%"/></a></td>
-<td width="50%"><a href="https://github.com/Rahulkush1?tab=repositories"><img src="./assets/universe/social-3.svg" alt="GitHub: Public repositories" width="100%"/></a></td>
-</tr>
-<tr>
-<td width="50%"><a href="https://rahulkushwaha-resume.tiiny.site"><img src="./assets/universe/social-4.svg" alt="Resume: Professional journey" width="100%"/></a></td>
-<td width="50%"><a href="mailto:rahulkush2023@gmail.com"><img src="./assets/universe/social-5.svg" alt="Email: Say hello" width="100%"/></a></td>
-</tr>
-</table>
+<p align="center">
+<a href="https://www.linkedin.com/in/rahulkushwaha19/"><img src="./assets/universe/social-0.svg" alt="LinkedIn: Professional network" width="48%"/></a><img src="./assets/layout/gap.svg" width="2%" alt=""/><a href="https://www.instagram.com/techpointrk/"><img src="./assets/universe/social-1.svg" alt="Instagram: @techpointrk" width="48%"/></a>
+</p>
+
+<p align="center">
+<a href="https://rahulkush1.github.io/"><img src="./assets/universe/social-2.svg" alt="Portfolio: Explore my work" width="48%"/></a><img src="./assets/layout/gap.svg" width="2%" alt=""/><a href="https://github.com/Rahulkush1?tab=repositories"><img src="./assets/universe/social-3.svg" alt="GitHub: Public repositories" width="48%"/></a>
+</p>
+
+<p align="center">
+<a href="https://rahulkushwaha-resume.tiiny.site"><img src="./assets/universe/social-4.svg" alt="Resume: Professional journey" width="48%"/></a><img src="./assets/layout/gap.svg" width="2%" alt=""/><a href="mailto:rahulkush2023@gmail.com"><img src="./assets/universe/social-5.svg" alt="Email: Say hello" width="48%"/></a>
+</p>
 
 ## ✦ Beyond the code
 
-<table>
-<tr>
-<td width="50%">
+**TechPointRK · Creator** — practical AI explainers, developer ideas and technology discoveries. [Explore my Instagram →](https://www.instagram.com/techpointrk/)
 
-**TechPointRK · Creator**
-
-Practical AI explainers, developer ideas and technology discoveries.
-
-[Explore my Instagram →](https://www.instagram.com/techpointrk/)
-
-</td>
-<td width="50%">
-
-**Engineering · Curiosity**
-
-I enjoy learning through experiments, exploring new tools and sharing what I find useful.
-
-[Connect on LinkedIn →](https://www.linkedin.com/in/rahulkushwaha19/)
-
-</td>
-</tr>
-</table>
+**Engineering · Curiosity** — I enjoy learning through experiments, exploring new tools and sharing what I find useful. [Connect on LinkedIn →](https://www.linkedin.com/in/rahulkushwaha19/)
 
 ## ✦ Let's make something cool
 
